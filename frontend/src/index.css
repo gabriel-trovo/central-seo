@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", sans-serif;
+  --font-serif: "Fraunces", serif;
+  --color-ink: #1c1915;
+  --color-paper: #f3efe6;
+  --color-pine: #0f6e56;
+  --color-pine-deep: #0b4f3e;
+  --color-clay: #9a3412;
+  --color-line: #e4dccb;
+  --color-card: #fffdf8;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
